@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Stands within:** **joy** — joy is the wage life pays itself for the trouble of existing; muditaqing is that wage felt at another's window — joy is the substance-pole, muditaqing the bond-pole it travels.
 - **Companion-pair:** **danaqing** — danaqing gives the gift; muditaqing rejoices when the gift was never yours to give — danaqing is the giving-pole, muditaqing the beholding-pole of unselfed love.
 - **Kin in the qing-family:** **jeongqing** — jeongqing thickens through shared friction and time; muditaqing can ignite in an instant for a stranger — jeongqing is the slowest-pole, muditaqing the fastest of the felt-bonds.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
